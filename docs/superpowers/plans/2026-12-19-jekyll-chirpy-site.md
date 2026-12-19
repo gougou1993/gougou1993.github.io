@@ -17,6 +17,7 @@
 | `Gemfile` | 声明 `jekyll-theme-chirpy ~> 7.6` 与 `html-proofer` |
 | `Gemfile.lock` | 锁定依赖版本，保证本地与 CI 一致（Task 5 生成） |
 | `_config.yml` | 站点身份、语言、时区、URL、评论/PWA 等开关 |
+| `_data/contact.yml`, `_data/share.yml` | 侧栏联系方式图标与文章分享按钮 |
 | `index.html` | 博客首页（文章列表），`layout: home` |
 | `_tabs/about.md` | 个人主页 / About 页 |
 | `_tabs/archives.md`, `categories.md`, `tags.md` | 归档、分类、标签页 |
@@ -36,7 +37,7 @@
 ### Task 1: 引入 Chirpy starter 关键文件
 
 **Files:**
-- Create: `Gemfile`, `_config.yml`, `index.html`, `.gitignore`, `.nojekyll`, `LICENSE`, `_plugins/`, `_tabs/`, `assets/`, `.github/workflows/pages-deploy.yml`
+- Create: `Gemfile`, `_config.yml`, `index.html`, `.gitignore`, `.nojekyll`, `LICENSE`, `_data/`, `_plugins/`, `_tabs/`, `assets/`, `.github/workflows/pages-deploy.yml`
 
 - [ ] **Step 1: 克隆 starter 到固定临时目录（不带子模块）**
 
@@ -56,6 +57,7 @@ cp /tmp/chirpy-starter/index.html .
 cp /tmp/chirpy-starter/.gitignore .
 cp /tmp/chirpy-starter/.nojekyll .
 cp /tmp/chirpy-starter/LICENSE .
+cp -R /tmp/chirpy-starter/_data .
 cp -R /tmp/chirpy-starter/_plugins .
 cp -R /tmp/chirpy-starter/_tabs .
 cp -R /tmp/chirpy-starter/assets .
@@ -76,7 +78,7 @@ Expected: 能看到 `Gemfile`、`_config.yml`、`index.html`、`.gitignore`、`.
 - [ ] **Step 4: 提交**
 
 ```bash
-git add -- Gemfile _config.yml index.html .gitignore .nojekyll LICENSE _plugins _tabs assets .github/workflows/pages-deploy.yml
+git add -- Gemfile _config.yml index.html .gitignore .nojekyll LICENSE _data _plugins _tabs assets .github/workflows/pages-deploy.yml
 git commit -m "feat: import Chirpy starter files"
 ```
 
