@@ -38,31 +38,29 @@
 **Files:**
 - Create: `Gemfile`, `_config.yml`, `index.html`, `.gitignore`, `.nojekyll`, `LICENSE`, `_plugins/`, `_tabs/`, `assets/`, `.github/workflows/pages-deploy.yml`
 
-- [ ] **Step 1: 克隆 starter 到临时目录（不带子模块）**
+- [ ] **Step 1: 克隆 starter 到固定临时目录（不带子模块）**
 
 ```bash
-CHIRPY_TMP="$(mktemp -d)" && git clone --depth 1 https://github.com/cotes2020/chirpy-starter.git "$CHIRPY_TMP/chirpy-starter" && echo "$CHIRPY_TMP/chirpy-starter"
+rm -rf /tmp/chirpy-starter && git clone --depth 1 https://github.com/cotes2020/chirpy-starter.git /tmp/chirpy-starter
 ```
 
-Expected: 输出临时路径，例如 `/var/folders/.../chirpy-starter`；无 `fatal:` 错误。
+Expected: 无 `fatal:` 错误；`/tmp/chirpy-starter` 存在。每次 bash 调用是独立 shell，因此用固定路径而非 shell 变量。
 
 - [ ] **Step 2: 复制关键文件到仓库**
 
-沿用上一步的 `CHIRPY_TMP`（同一 shell 会话）：
-
 ```bash
 cd /Users/zhongrushu/GitHub/gougou1993.github.io
-cp "$CHIRPY_TMP/chirpy-starter/Gemfile" .
-cp "$CHIRPY_TMP/chirpy-starter/_config.yml" .
-cp "$CHIRPY_TMP/chirpy-starter/index.html" .
-cp "$CHIRPY_TMP/chirpy-starter/.gitignore" .
-cp "$CHIRPY_TMP/chirpy-starter/.nojekyll" .
-cp "$CHIRPY_TMP/chirpy-starter/LICENSE" .
-cp -R "$CHIRPY_TMP/chirpy-starter/_plugins" .
-cp -R "$CHIRPY_TMP/chirpy-starter/_tabs" .
-cp -R "$CHIRPY_TMP/chirpy-starter/assets" .
+cp /tmp/chirpy-starter/Gemfile .
+cp /tmp/chirpy-starter/_config.yml .
+cp /tmp/chirpy-starter/index.html .
+cp /tmp/chirpy-starter/.gitignore .
+cp /tmp/chirpy-starter/.nojekyll .
+cp /tmp/chirpy-starter/LICENSE .
+cp -R /tmp/chirpy-starter/_plugins .
+cp -R /tmp/chirpy-starter/_tabs .
+cp -R /tmp/chirpy-starter/assets .
 mkdir -p .github/workflows
-cp "$CHIRPY_TMP/chirpy-starter/.github/workflows/pages-deploy.yml" .github/workflows/
+cp /tmp/chirpy-starter/.github/workflows/pages-deploy.yml .github/workflows/
 ```
 
 注意：不要复制 `.gitmodules`；不要把 `assets/lib` 当作 git 子模块初始化。
@@ -191,13 +189,13 @@ avatar: # TODO: 填入头像路径，例如 /assets/img/avatar.jpg
 
 `baseurl: ""`、`theme_mode:`（留空）、`comments.provider:`（留空）、`analytics` 各 ID（留空）、`pwa.enabled: true` 均沿用 starter 原值，不做改动。
 
-- [ ] **Step 7: 本地构建验证配置无语法错误**
+- [ ] **Step 7: 验证配置 YAML 语法**
 
 ```bash
-bundle exec jekyll build --trace
+ruby -e 'require "yaml"; YAML.load_file("_config.yml"); puts "YAML OK"'
 ```
 
-Expected: 此时 `Gemfile.lock` 尚未生成、依赖未安装，若报 `Could not find gem 'jekyll-theme-chirpy'` 属预期；本步骤只确认 YAML 解析不报错即可。若出现 `Psych::SyntaxError` 或 `YAML Exception`，回到对应步骤修正缩进。
+Expected: 输出 `YAML OK`。若报 `Psych::SyntaxError`，回到对应步骤修正缩进。
 
 - [ ] **Step 8: 提交**
 
