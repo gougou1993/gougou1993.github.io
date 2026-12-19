@@ -1,7 +1,7 @@
 ---
 title: 便签（dsh-sticky-notes）
-date: 2026-12-19 13:44:28 +0800
-categories: [dsh插件]
+date: 2026-12-19 17:30:28 +0800
+categories: [DSH插件]
 tags: [DSH, DSH Plugin]
 ---
 
