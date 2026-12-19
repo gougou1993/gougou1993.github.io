@@ -6,44 +6,41 @@ theme: jekyll-theme-chirpy
 # The language of the webpage › http://www.lingoes.net/en/translator/langcode.htm
 # If it has the same name as one of the files in folder `_data/locales`, the layout language will also be changed,
 # otherwise, the layout language will use the default value of 'en'.
-lang: en
+lang: zh-CN
 
 # Change to your timezone › https://zones.arilyn.cc
-timezone:
+timezone: Asia/Shanghai
 
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Chirpy # the main title
+title: gougou1993 # the main title
 
-tagline: A text-focused Jekyll theme # it will display as the subtitle
+tagline: 代码与生活 # 首页副标题
 
 description: >- # used by seo meta and the atom feed
-  A minimal, responsive and feature-rich Jekyll theme for technical writing.
+  gougou1993 的个人主页与技术博客，记录代码、工具与生活。
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
-url: ""
+url: "https://gougou1993.github.io"
 
 github:
-  username: github_username # change to your GitHub username
+  username: gougou1993
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username: # 可选：填入 Twitter/X 用户名
 
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: your_full_name
-  email: example@domain.com # change to your email address
-  fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
+  name: gougou1993 # TODO: 换成你的姓名
+  email: # TODO: 换成你的邮箱；留空则页脚不显示
+  fediverse_handle:
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/username # change to your Twitter homepage
-    - https://github.com/username # change to your GitHub homepage
-    # Uncomment below to add more social links
-    # - https://www.facebook.com/username
-    # - https://www.linkedin.com/in/username
+    - https://github.com/gougou1993 # 首个链接是版权所有者链接
+    # - https://twitter.com/your_handle # TODO: 需要时取消注释并替换
 
 # Site Verification Settings
 webmaster_verifications:
@@ -99,7 +96,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar:
+avatar: # TODO: 填入头像路径，例如 /assets/img/avatar.jpg
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
