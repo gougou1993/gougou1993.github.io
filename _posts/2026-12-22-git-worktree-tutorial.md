@@ -81,14 +81,14 @@ git worktree list
 本站目前的输出：
 
 ```text
-/Users/zhongrushu/GitHub/gougou1993.github.io  b5ef83c [main]
+/Users/yourusername/GitHub/gougou1993.github.io  b5ef83c [main]
 ```
 
 如果加了 hotfix worktree，会多一行：
 
 ```text
-/Users/zhongrushu/GitHub/gougou1993.github.io  b5ef83c [main]
-/Users/zhongrushu/GitHub/hotfix               b5ef83c [hotfix]
+/Users/yourusername/GitHub/gougou1993.github.io  b5ef83c [main]
+/Users/yourusername/GitHub/hotfix               b5ef83c [hotfix]
 ```
 
 ### 在 worktree 里工作
