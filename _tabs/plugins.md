@@ -21,14 +21,14 @@ order: 5
 
 1. [第一个 DSH 插件]({{ '/posts/first-dsh-plugin/' | relative_url }})
 2. [插件工具开发：从 defineTool 到策略与渲染]({{ '/posts/dsh-plugin-tool/' | relative_url }})
-3. 插件配置与持久化
+3. [插件配置与持久化]({{ '/posts/dsh-plugin-config/' | relative_url }})
 4. [打包与安装：从 patch 到 bundle]({{ '/posts/dsh-bundle-package/' | relative_url }})
 5. [发布插件与插件索引]({{ '/posts/publish-dsh-plugin-index/' | relative_url }})
 
 ### 卷三 · 进阶架构
 
-6. Cordis 框架入门：服务与事件
-7. 动态 Cordis 与可逆副作用
+6. [Cordis 框架入门：服务、事件与生命周期]({{ '/posts/cordis-fundamentals/' | relative_url }})
+7. [通过提示词配置持久化插件：动态安装与 MCP 接入]({{ '/posts/dynamic-cordis/' | relative_url }})
 8. 自定义 LLM 适配器
 9. Host 工具 + Client UI 组合
 
