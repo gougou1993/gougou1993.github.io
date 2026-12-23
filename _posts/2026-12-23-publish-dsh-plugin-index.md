@@ -168,7 +168,7 @@ pnpm publish → 触发 workflow → 运行生成器 → 提交 index.json → P
 | 卷二 · 前一篇 | [打包与安装：从 patch 到 bundle]({{ '/posts/dsh-bundle-package/' | relative_url }}) |
 | 卷二 · 本篇 | 发布插件与插件索引 |
 | 卷三 · 下一篇 | Cordis 框架入门：服务与事件 |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

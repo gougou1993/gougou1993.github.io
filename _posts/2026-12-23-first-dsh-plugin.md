@@ -5,7 +5,7 @@ categories: [DSH插件开发]
 tags: [DSH, DSH Plugin, Cordis]
 ---
 
-这是「DSH Harness 插件系列」卷二的第一篇，面向想自己写插件的读者。我们从零做一个最小插件，用 `--patch` 覆盖层加载进 Web UI，再顺带搞懂插件的生命周期、依赖声明和三种写法。
+这是「DeepSeek Harness 插件系列」卷二的第一篇，面向想自己写插件的读者。我们从零做一个最小插件，用 `--patch` 覆盖层加载进 Web UI，再顺带搞懂插件的生命周期、依赖声明和三种写法。
 
 内容基于 DSH 安装版官方文档 `docs/user/develop/basic/index.zh.md`，具体操作与 API 以你本机安装版本为准。
 
@@ -170,7 +170,7 @@ export default class MyService extends Service {
 | 卷一 | [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }}) |
 | 卷二 · 本篇 | 第一个 DSH 插件 |
 | 卷二 · 下一篇 | 插件工具开发（`ctx.tools`、工具 schema 与权限） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

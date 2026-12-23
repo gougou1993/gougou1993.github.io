@@ -124,7 +124,7 @@ async execute(args, exec) {
 | 卷二 · 前一篇 | [第一个 DSH 插件]({{ '/posts/first-dsh-plugin/' | relative_url }}) |
 | 卷二 · 本篇 | 插件工具开发 |
 | 卷二 · 下一篇 | 插件配置与持久化（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

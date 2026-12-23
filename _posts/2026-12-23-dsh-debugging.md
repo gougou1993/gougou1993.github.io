@@ -112,7 +112,7 @@ job_kill(id)        → 停止任务
 | 卷四 · 前一篇 | [版本兼容与 engines.dsh]({{ '/posts/engine-dsh-compatibility/' | relative_url }}) |
 | 卷四 · 本篇 | 调试与可观测性 |
 | 卷四 · 下一篇 | 插件安全与权限边界（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

@@ -196,7 +196,7 @@ if (!response.ok) {
 | 卷三 · 前一篇 | [通过提示词配置持久化插件]({{ '/posts/dynamic-cordis/' | relative_url }}) |
 | 卷三 · 本篇 | 自定义 LLM 适配器 |
 | 卷三 · 下一篇 | Host 服务 + Client UI 组合（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

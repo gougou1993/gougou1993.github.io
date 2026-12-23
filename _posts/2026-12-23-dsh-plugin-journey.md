@@ -5,7 +5,7 @@ categories: [DSH插件开发]
 tags: [DSH, DSH Plugin, 实战复盘]
 ---
 
-卷四最后一篇，也是整个「DSH Harness 插件系列」的收官：拿一个真实插件走一遍全流程，把前面十几篇串起来。
+卷四最后一篇，也是整个「DeepSeek Harness 插件系列」的收官：拿一个真实插件走一遍全流程，把前面十几篇串起来。
 
 选 [便签（dsh-sticky-notes）]({{ '/posts/dsh-sticky-notes/' | relative_url }})。它的功能从公开介绍里能完整看到：侧栏彩色便签、自动保存、置顶与搜索、归档与废纸篓、批量操作、导入导出、让 AI 帮忙记查整理，以及一组斜杠命令。
 

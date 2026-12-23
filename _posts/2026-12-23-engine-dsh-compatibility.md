@@ -70,7 +70,7 @@ tags: [DSH, Engines, SemVer, 版本兼容]
 | 卷二 | [打包与安装]({{ '/posts/dsh-bundle-package/' | relative_url }}) · [发布插件与插件索引]({{ '/posts/publish-dsh-plugin-index/' | relative_url }}) |
 | 卷四 · 本篇 | 版本兼容与 `engines.dsh` |
 | 卷四 · 下一篇 | 调试与可观测性（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

@@ -1,4 +1,4 @@
-# DSH Harness 插件系列博客 — 设计文档
+# DeepSeek Harness 插件系列博客 — 设计文档
 
 日期：2026-12-23
 仓库：`gougou1993.github.io`（Jekyll + Chirpy + GitHub Actions）

@@ -87,7 +87,7 @@ UI 部分通过 `dsh.client` 声明，是一个独立的浏览器模块：
 | 卷三 · 前一篇 | [自定义 LLM 适配器]({{ '/posts/llm-adapter/' | relative_url }}) |
 | 卷三 · 本篇 | Host 服务 + Client UI 组合 |
 | 卷四 · 下一篇 | 版本兼容与 `engines.dsh`（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

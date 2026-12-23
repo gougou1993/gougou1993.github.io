@@ -128,7 +128,7 @@ export interface Config {
 | 卷二 · 本篇 | 插件配置与持久化 |
 | 卷二 · 后续 | [打包与安装]({{ '/posts/dsh-bundle-package/' | relative_url }}) · [发布插件与插件索引]({{ '/posts/publish-dsh-plugin-index/' | relative_url }}) |
 | 卷三 · 下一篇 | Cordis 框架入门：服务与事件 |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 

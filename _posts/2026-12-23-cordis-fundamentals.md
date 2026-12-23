@@ -142,7 +142,7 @@ export function apply(ctx: Context) {
 | 卷二 | 五篇已齐（总览见 [插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})） |
 | 卷三 · 本篇 | Cordis 框架入门：服务、事件与生命周期 |
 | 卷三 · 下一篇 | 通过提示词配置持久化插件（待发布） |
-| 导航页 | [DSH Harness 插件系列]({{ '/plugins/' | relative_url }}) |
+| 导航页 | [DeepSeek Harness 插件系列]({{ '/plugins/' | relative_url }}) |
 
 ## 踩坑与最佳实践
 
