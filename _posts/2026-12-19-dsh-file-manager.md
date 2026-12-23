@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 侧边栏直接管理当前工作区的文件：浏览目录、预览和编辑文本、新建/重命名/删除文件与文件夹——不用离开对话去开文件管理器。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

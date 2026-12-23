@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 里管理 MySQL：连数据库、写 SQL、看表结构、管库和账号。不用装 `mysql` 命令行工具，日常操作点一点就能完成，还能让 AI 帮你查数据。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

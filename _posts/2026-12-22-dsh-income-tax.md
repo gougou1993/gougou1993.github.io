@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 侧边栏打开的中国个人所得税计算器。支持按月预扣、累计预扣和年度汇算三种方式，输入自动保存在本机，不用每次重填。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

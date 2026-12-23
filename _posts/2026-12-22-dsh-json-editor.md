@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 侧边栏打开的 JSON 编辑器。编辑、格式化、校验、树形浏览——一边写一边就知道 JSON 对不对，内容自动保存在本机。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

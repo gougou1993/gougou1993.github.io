@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 里直接管理 Redis：连接多个 Redis 服务、浏览键值、查看服务器状态、执行命令。不用安装 `redis-cli`，也不用记命令行参数——鼠标点一点就能完成日常操作，还能让 AI 帮你查。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

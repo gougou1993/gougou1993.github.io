@@ -7,6 +7,8 @@ tags: [DSH, DSH Plugin]
 
 在 DSH 侧边栏随手记事的轻量便签本。彩色卡片、自动保存，写完就忘不掉——还能让 AI 帮你记、帮你查、帮你整理。
 
+> 安装方式、插件索引与全部插件对照见 [DSH 插件生态总览]({{ '/posts/dsh-plugin-overview/' | relative_url }})。
+
 ## 安装
 
 ### 方式一：通过 dsh-market 搜索安装（推荐）

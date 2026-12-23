@@ -1,0 +1,42 @@
+---
+icon: fas fa-puzzle-piece
+order: 5
+---
+
+## DSH Harness 插件系列
+
+围绕 DeepSeek Harness 插件生态的中文系列：从安装使用，到开发、打包、发布与运维。
+
+### 卷一 · 使用者入门
+
+- [DSH 插件生态总览：安装、索引与工作流]({{ '/posts/dsh-plugin-overview/' | relative_url }}) — 公共安装步骤、索引源与插件对照表
+- [便签（dsh-sticky-notes）]({{ '/posts/dsh-sticky-notes/' | relative_url }})
+- [文件管理（dsh-file-manager）]({{ '/posts/dsh-file-manager/' | relative_url }})
+- [JSON 编辑器（dsh-json-editor）]({{ '/posts/dsh-json-editor/' | relative_url }})
+- [个税计算器（dsh-income-tax）]({{ '/posts/dsh-income-tax/' | relative_url }})
+- [Redis 客户端（dsh-redis-client）]({{ '/posts/dsh-redis-client/' | relative_url }})
+- [MySQL 客户端（dsh-mysql-client）]({{ '/posts/dsh-mysql-client/' | relative_url }})
+
+### 卷二 · 插件开发基础
+
+1. 第一个 DSH 插件
+2. 插件工具开发
+3. 插件配置与持久化
+4. 打包与安装
+5. 发布插件与插件索引
+
+### 卷三 · 进阶架构
+
+6. Cordis 框架入门：服务与事件
+7. 动态 Cordis 与可逆副作用
+8. 自定义 LLM 适配器
+9. Host 工具 + Client UI 组合
+
+### 卷四 · 工程实践与运维
+
+10. 版本兼容与 `engines.dsh`
+11. 调试与可观测性
+12. 插件安全与权限边界
+13. 从想法到上线：以 `dsh-sticky-notes` 为例
+
+> 卷二及之后的篇目将逐步发布；写作以 DSH 安装版官方文档为准，具体 API 与版本以本机安装版本为准。
