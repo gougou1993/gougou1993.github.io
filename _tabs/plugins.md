@@ -29,8 +29,8 @@ order: 5
 
 6. [Cordis 框架入门：服务、事件与生命周期]({{ '/posts/cordis-fundamentals/' | relative_url }})
 7. [通过提示词配置持久化插件：动态安装与 MCP 接入]({{ '/posts/dynamic-cordis/' | relative_url }})
-8. 自定义 LLM 适配器
-9. Host 工具 + Client UI 组合
+8. [自定义 LLM 适配器]({{ '/posts/llm-adapter/' | relative_url }})
+9. [Host 服务 + Client UI 组合：一个操作，两个调用方]({{ '/posts/host-ui-tools/' | relative_url }})
 
 ### 卷四 · 工程实践与运维
 
