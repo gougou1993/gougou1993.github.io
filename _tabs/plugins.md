@@ -34,9 +34,9 @@ order: 5
 
 ### 卷四 · 工程实践与运维
 
-10. 版本兼容与 `engines.dsh`
-11. 调试与可观测性
-12. 插件安全与权限边界
-13. 从想法到上线：以 `dsh-sticky-notes` 为例
+10. [版本兼容与 `engines.dsh`]({{ '/posts/engine-dsh-compatibility/' | relative_url }})
+11. [调试与可观测性]({{ '/posts/dsh-debugging/' | relative_url }})
+12. [插件安全与权限边界]({{ '/posts/dsh-plugin-security/' | relative_url }})
+13. [从想法到上线：以 `dsh-sticky-notes` 为例]({{ '/posts/dsh-plugin-journey/' | relative_url }})
 
 > 卷二及之后的篇目将逐步发布；写作以 DSH 安装版官方文档为准，具体 API 与版本以本机安装版本为准。
