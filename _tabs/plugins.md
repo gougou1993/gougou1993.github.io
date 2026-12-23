@@ -20,7 +20,7 @@ order: 5
 ### 卷二 · 插件开发基础
 
 1. [第一个 DSH 插件]({{ '/posts/first-dsh-plugin/' | relative_url }})
-2. 插件工具开发
+2. [插件工具开发：从 defineTool 到策略与渲染]({{ '/posts/dsh-plugin-tool/' | relative_url }})
 3. 插件配置与持久化
 4. [打包与安装：从 patch 到 bundle]({{ '/posts/dsh-bundle-package/' | relative_url }})
 5. [发布插件与插件索引]({{ '/posts/publish-dsh-plugin-index/' | relative_url }})
