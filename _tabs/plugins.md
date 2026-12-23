@@ -19,7 +19,7 @@ order: 5
 
 ### 卷二 · 插件开发基础
 
-1. 第一个 DSH 插件
+1. [第一个 DSH 插件]({{ '/posts/first-dsh-plugin/' | relative_url }})
 2. 插件工具开发
 3. 插件配置与持久化
 4. 打包与安装
