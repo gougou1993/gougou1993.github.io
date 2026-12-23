@@ -3,7 +3,7 @@ icon: fas fa-puzzle-piece
 order: 5
 ---
 
-## DSH Harness 插件系列
+## DeepSeek Harness 插件系列
 
 围绕 DeepSeek Harness 插件生态的中文系列：从安装使用，到开发、打包、发布与运维。
 
