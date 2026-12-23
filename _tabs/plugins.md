@@ -22,7 +22,7 @@ order: 5
 1. [第一个 DSH 插件]({{ '/posts/first-dsh-plugin/' | relative_url }})
 2. 插件工具开发
 3. 插件配置与持久化
-4. 打包与安装
+4. [打包与安装：从 patch 到 bundle]({{ '/posts/dsh-bundle-package/' | relative_url }})
 5. 发布插件与插件索引
 
 ### 卷三 · 进阶架构
