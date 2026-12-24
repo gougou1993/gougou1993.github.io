@@ -43,10 +43,10 @@ JavaScript 是 Web 的原生语言，也是 Node.js 的服务端语言。它有�
 | # | 篇目 | 状态 |
 | --- | --- | --- |
 | 1 | [JavaScript 入门与实战：变量、类型与函数]({{ '/posts/javascript-basics/' | relative_url }}) | 已发布 |
-| 2 | 数组、对象与常用内置 API | 待发布 |
-| 3 | 原型、类与 this | 待发布 |
+| 2 | [数组、对象与常用内置 API]({{ '/posts/javascript-collections/' | relative_url }}) | 已发布 |
+| 3 | [原型、类与 this]({{ '/posts/javascript-prototype-this/' | relative_url }}) | 已发布 |
 | 4 | [模块系统：从 CommonJS 到 ESM]({{ '/posts/javascript-modules/' | relative_url }}) | 已发布 |
-| 5 | 错误处理与调试 | 待发布 |
+| 5 | [错误处理与调试]({{ '/posts/javascript-errors/' | relative_url }}) | 已发布 |
 | 6 | [事件循环与并发模型]({{ '/posts/javascript-event-loop/' | relative_url }}) | 已发布 |
 
 ### 卷二 · 异步编程

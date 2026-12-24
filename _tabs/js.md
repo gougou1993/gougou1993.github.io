@@ -12,10 +12,10 @@ order: 6
 ### 卷一 · 语言核心
 
 1. [JavaScript 入门与实战：变量、类型与函数]({{ '/posts/javascript-basics/' | relative_url }})
-2. 数组、对象与常用内置 API
-3. 原型、类与 this
+2. [数组、对象与常用内置 API]({{ '/posts/javascript-collections/' | relative_url }})
+3. [原型、类与 this]({{ '/posts/javascript-prototype-this/' | relative_url }})
 4. [模块系统：从 CommonJS 到 ESM]({{ '/posts/javascript-modules/' | relative_url }})
-5. 错误处理与调试
+5. [错误处理与调试]({{ '/posts/javascript-errors/' | relative_url }})
 6. [事件循环与并发模型]({{ '/posts/javascript-event-loop/' | relative_url }})
 
 ### 卷二 · 异步编程
