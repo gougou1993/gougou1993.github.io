@@ -51,10 +51,10 @@ Python 是脚本、自动化、数据处理和 AI 开发的默认语言。它上
 
 ### 卷二 · 进阶特性
 
-7. 推导式、生成器与迭代器
-8. 装饰器与上下文管理器
-9. 类型注解与静态检查
-10. 异步编程：asyncio
+7. [推导式、生成器与迭代器]({{ '/posts/python-generators/' | relative_url }})
+8. [装饰器与上下文管理器]({{ '/posts/python-decorators/' | relative_url }})
+9. [类型注解与静态检查]({{ '/posts/python-typing/' | relative_url }})
+10. [异步编程：asyncio]({{ '/posts/python-asyncio/' | relative_url }})
 
 ### 卷三 · 标准库与工程
 
