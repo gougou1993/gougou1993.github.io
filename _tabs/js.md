@@ -36,9 +36,9 @@ order: 6
 - [nvm 入门与实战]({{ '/posts/nvm-tutorial/' | relative_url }})
 - [npm 入门与实战]({{ '/posts/npm-tutorial/' | relative_url }})
 - [pnpm 入门与实战]({{ '/posts/pnpm-tutorial/' | relative_url }})
-- TypeScript 入门与实战
-- 构建工具：Vite 与打包
-- JavaScript 测试入门
-- 代码规范与质量工具
+- [TypeScript 入门与实战]({{ '/posts/typescript-basics/' | relative_url }})
+- [构建工具：Vite 与打包]({{ '/posts/vite-bundler/' | relative_url }})
+- [JavaScript 测试入门]({{ '/posts/javascript-testing/' | relative_url }})
+- [代码规范与质量工具]({{ '/posts/javascript-quality-ci/' | relative_url }})
 
-> 未列链接的篇目将逐步发布；代码示例以 Node.js 直接可跑为主，版本相关细节以你本机环境为准。
+> 代码示例以 Node.js 直接可跑为主，版本相关细节以你本机环境为准。

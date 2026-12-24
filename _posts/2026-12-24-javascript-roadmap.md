@@ -66,10 +66,10 @@ JavaScript 是 Web 的原生语言，也是 Node.js 的服务端语言。它有�
 
 已有工具链：[nvm]({{ '/posts/nvm-tutorial/' | relative_url }}) · [npm]({{ '/posts/npm-tutorial/' | relative_url }}) · [pnpm]({{ '/posts/pnpm-tutorial/' | relative_url }})
 
-14. TypeScript 入门与实战
-15. 构建工具：Vite 与打包
-16. JavaScript 测试入门
-17. 代码规范与质量工具
+14. [TypeScript 入门与实战]({{ '/posts/typescript-basics/' | relative_url }})
+15. [构建工具：Vite 与打包]({{ '/posts/vite-bundler/' | relative_url }})
+16. [JavaScript 测试入门]({{ '/posts/javascript-testing/' | relative_url }})
+17. [代码规范与质量工具]({{ '/posts/javascript-quality-ci/' | relative_url }})
 
 ## 怎么学这套教程
 
