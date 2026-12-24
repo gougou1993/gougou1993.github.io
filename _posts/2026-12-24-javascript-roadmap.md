@@ -58,9 +58,9 @@ JavaScript 是 Web 的原生语言，也是 Node.js 的服务端语言。它有�
 
 ### 卷三 · 浏览器与 DOM
 
-11. 浏览器运行环境与事件机制
-12. Fetch、CORS 与网络请求
-13. 浏览器存储与本地状态
+11. [浏览器运行环境与事件机制]({{ '/posts/javascript-dom-events/' | relative_url }})
+12. [Fetch、CORS 与网络请求]({{ '/posts/javascript-fetch-cors/' | relative_url }})
+13. [浏览器存储与本地状态]({{ '/posts/javascript-storage/' | relative_url }})
 
 ### 卷四 · 工程化与 TypeScript
 
