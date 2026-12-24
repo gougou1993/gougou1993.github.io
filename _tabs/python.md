@@ -13,10 +13,10 @@ order: 7
 
 1. [Python 入门与实战：变量、类型与基本语法]({{ '/posts/python-basics/' | relative_url }})
 2. [数据结构：列表、元组、字典与集合]({{ '/posts/python-data-structures/' | relative_url }})
-3. 控制流与函数
+3. [控制流与函数]({{ '/posts/python-control-flow/' | relative_url }})
 4. [模块、包与导入机制]({{ '/posts/python-modules/' | relative_url }})
-5. 面向对象编程
-6. 异常处理与调试
+5. [面向对象编程]({{ '/posts/python-oop/' | relative_url }})
+6. [异常处理与调试]({{ '/posts/python-errors/' | relative_url }})
 
 ### 卷二 · 进阶特性
 

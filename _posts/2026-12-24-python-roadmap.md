@@ -44,10 +44,10 @@ Python 是脚本、自动化、数据处理和 AI 开发的默认语言。它上
 | --- | --- | --- |
 | 1 | [Python 入门与实战：变量、类型与基本语法]({{ '/posts/python-basics/' | relative_url }}) | 已发布 |
 | 2 | [数据结构：列表、元组、字典与集合]({{ '/posts/python-data-structures/' | relative_url }}) | 已发布 |
-| 3 | 控制流与函数 | 待发布 |
+| 3 | [控制流与函数]({{ '/posts/python-control-flow/' | relative_url }}) | 已发布 |
 | 4 | [模块、包与导入机制]({{ '/posts/python-modules/' | relative_url }}) | 已发布 |
-| 5 | 面向对象编程 | 待发布 |
-| 6 | 异常处理与调试 | 待发布 |
+| 5 | [面向对象编程]({{ '/posts/python-oop/' | relative_url }}) | 已发布 |
+| 6 | [异常处理与调试]({{ '/posts/python-errors/' | relative_url }}) | 已发布 |
 
 ### 卷二 · 进阶特性
 
