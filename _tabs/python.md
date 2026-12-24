@@ -36,8 +36,8 @@ order: 7
 
 ### 卷四 · 实战方向
 
-15. HTTP 与 API 实战
-16. 数据处理实战
-17. 用 Python 写一个 AI 小工具
+15. [HTTP 与 API 实战]({{ '/posts/python-http-api/' | relative_url }})
+16. [数据处理实战]({{ '/posts/python-data-processing/' | relative_url }})
+17. [用 Python 写一个 AI 小工具]({{ '/posts/python-ai-tool/' | relative_url }})
 
 > 未列链接的篇目将逐步发布；代码示例以标准库直接可跑为主，版本相关细节以你本机环境为准。

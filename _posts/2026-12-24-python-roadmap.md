@@ -67,9 +67,9 @@ Python 是脚本、自动化、数据处理和 AI 开发的默认语言。它上
 
 ### 卷四 · 实战方向
 
-15. HTTP 与 API 实战
-16. 数据处理实战
-17. 用 Python 写一个 AI 小工具
+15. [HTTP 与 API 实战]({{ '/posts/python-http-api/' | relative_url }})
+16. [数据处理实战]({{ '/posts/python-data-processing/' | relative_url }})
+17. [用 Python 写一个 AI 小工具]({{ '/posts/python-ai-tool/' | relative_url }})
 
 ## 怎么学这套教程
 
