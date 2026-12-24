@@ -7,6 +7,8 @@ tags: [uv, Python, 包管理]
 
 前面几篇讲了 npm、pnpm、nvm、SDKMAN!、Homebrew，覆盖 Node、Java 和 macOS 工具链。这篇讲 uv——Python 生态里近两年最火的工具，一个用 Rust 写的"全能型"包与项目管理器。
 
+> 本篇属于 [Python 教程系列]({{ '/posts/python-roadmap/' | relative_url }}) 的卷三工具链，系列目录见 [Python 系列]({{ '/python/' | relative_url }})。
+
 如果你写过 Python，大概率被这些事折磨过：`pip install` 慢、虚拟环境要手动建、依赖版本锁不住、Python 版本切换靠 pyenv。uv 的目标是把这些全收进一个工具里，而且快得离谱。
 
 ## uv 是什么
