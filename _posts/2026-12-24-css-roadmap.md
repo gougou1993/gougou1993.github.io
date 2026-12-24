@@ -44,8 +44,8 @@ CSS 看起来简单——写几条声明，页面就变样了。但真正遇到"
 | 1 | [CSS 入门：层叠、继承与样式来源]({{ '/posts/css-cascade/' | relative_url }}) | 已发布 |
 | 2 | [选择器与优先级]({{ '/posts/css-selectors/' | relative_url }}) | 已发布 |
 | 3 | [盒模型与尺寸]({{ '/posts/css-box-model/' | relative_url }}) | 已发布 |
-| 4 | 颜色、单位与自定义属性 | 待发布 |
-| 5 | 排版与字体 | 待发布 |
+| 4 | [颜色、单位与自定义属性]({{ '/posts/css-colors-units/' | relative_url }}) | 已发布 |
+| 5 | [排版与字体]({{ '/posts/css-typography/' | relative_url }}) | 已发布 |
 
 ### 卷二 · 布局
 

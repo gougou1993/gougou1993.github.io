@@ -14,8 +14,8 @@ order: 8
 1. [CSS 入门：层叠、继承与样式来源]({{ '/posts/css-cascade/' | relative_url }})
 2. [选择器与优先级]({{ '/posts/css-selectors/' | relative_url }})
 3. [盒模型与尺寸]({{ '/posts/css-box-model/' | relative_url }})
-4. 颜色、单位与自定义属性
-5. 排版与字体
+4. [颜色、单位与自定义属性]({{ '/posts/css-colors-units/' | relative_url }})
+5. [排版与字体]({{ '/posts/css-typography/' | relative_url }})
 
 ### 卷二 · 布局
 
