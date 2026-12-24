@@ -11,6 +11,8 @@ tags: [Agent Skills, Agent, LLM, AI]
 
 本篇基于 DSH 安装版的 `docs/subsystems/skills.zh.md`（写作时版本 `0.3.0-rc.2`），讲清 Skill 是什么、怎么发现、怎么写，并给本站写一个真实可用的例子。
 
+> 本篇是 [Agent Skill 开发教程系列]({{ '/agent-skills/' | relative_url }}) 的概念基础篇；动手设计、触发、评估与分发见[系列总览]({{ '/posts/agent-skills-roadmap/' | relative_url }})。
+
 ## Skill 是什么
 
 Skill 是**按需加载的指令包**——一个 Markdown 文件，告诉 Agent"做某类任务时该怎么做得更好"。
