@@ -7,6 +7,8 @@ tags: [npm, Node.js, 包管理]
 
 前面几篇教程讲的都是 Git 和静态站点。这篇换个方向——讲 npm，JavaScript 生态的包管理器。这个博客本身是 Jekyll（Ruby）写的，不用 npm，但它的主题 Chirpy 在构建时用到了 npm 工具链。理解 npm，对前端项目是必修课，对本站这类混合技术栈的项目也有帮助。
 
+> 本篇属于 [JavaScript 教程系列]({{ '/posts/javascript-roadmap/' | relative_url }}) 的卷四工具链，系列目录见 [JavaScript 系列]({{ '/js/' | relative_url }})。
+
 ## npm 是什么
 
 npm 是 Node.js 的包管理器。它做三件事：

@@ -7,6 +7,8 @@ tags: [nvm, Node.js, 版本管理]
 
 前面几篇讲了 npm、pnpm 这些包管理器。这篇讲 nvm——它管的不是包，而是 **Node.js 本身的版本**。
 
+> 本篇属于 [JavaScript 教程系列]({{ '/posts/javascript-roadmap/' | relative_url }}) 的卷四工具链，系列目录见 [JavaScript 系列]({{ '/js/' | relative_url }})。
+
 如果你同时维护多个项目，很可能遇到这种尴尬：A 项目要求 Node 18，B 项目要 Node 24，全局只装一个版本怎么办？nvm 就是解决这个问题的。
 
 ## nvm 是什么

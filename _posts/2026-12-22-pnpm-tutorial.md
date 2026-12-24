@@ -7,6 +7,8 @@ tags: [pnpm, Node.js, 包管理]
 
 上一篇讲了 npm。这篇讲它的一个替代品——pnpm。如果你有多个 JavaScript 项目，或者每个项目的 `node_modules` 都占好几个 GB，pnpm 能显著改善这种状况。
 
+> 本篇属于 [JavaScript 教程系列]({{ '/posts/javascript-roadmap/' | relative_url }}) 的卷四工具链，系列目录见 [JavaScript 系列]({{ '/js/' | relative_url }})。
+
 本站的 DSH 插件文章里多次提到"内部由 pnpm 完成安装"——DSH 的插件管理底层用的就是 pnpm。本机也装了 pnpm 10.34.5。理解它，对使用 DSH 和现代前端项目都有帮助。
 
 ## pnpm 是什么
