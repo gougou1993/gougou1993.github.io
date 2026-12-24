@@ -9,6 +9,8 @@ tags: [Agent, Tools, LLM, AI]
 
 Agent（智能体）和普通聊天机器人的区别，就在于它能调工具。模型负责"想"，工具负责"做"。工具设计得好，Agent 可靠；设计得糙，Agent 就会反复调错、参数乱填、被返回结果带偏。
 
+> 本篇是 [Agent Tools 开发教程系列]({{ '/agent-tools/' | relative_url }}) 的概念基础篇；从零设计、契约、错误恢复、评估与治理见[系列总览]({{ '/posts/agent-tools-roadmap/' | relative_url }})。
+
 ## Agent 与工具的关系
 
 一个能干活的 Agent，本质上是一个循环：
