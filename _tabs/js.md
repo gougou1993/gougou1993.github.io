@@ -20,10 +20,10 @@ order: 6
 
 ### 卷二 · 异步编程
 
-7. Promise 入门与实战
-8. async/await 与异步流程控制
-9. 异步迭代与 Stream
-10. 实战：写一个并发请求与重试工具
+7. [Promise 入门与实战]({{ '/posts/javascript-promise/' | relative_url }})
+8. [async/await 与异步流程控制]({{ '/posts/javascript-async-await/' | relative_url }})
+9. [异步迭代与 Stream]({{ '/posts/javascript-streams/' | relative_url }})
+10. [实战：写一个并发请求与重试工具]({{ '/posts/javascript-concurrency-tool/' | relative_url }})
 
 ### 卷三 · 浏览器与 DOM
 
