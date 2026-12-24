@@ -1,6 +1,6 @@
 ---
 icon: fas fa-paint-brush
-order: 8
+order: 5
 ---
 
 ## CSS 教程系列

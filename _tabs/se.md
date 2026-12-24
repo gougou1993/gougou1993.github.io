@@ -1,6 +1,6 @@
 ---
 icon: fas fa-layer-group
-order: 9
+order: 8
 ---
 
 ## 软件工程教程系列
