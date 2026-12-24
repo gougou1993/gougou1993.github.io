@@ -58,10 +58,10 @@ Python 是脚本、自动化、数据处理和 AI 开发的默认语言。它上
 
 ### 卷三 · 标准库与工程
 
-11. 文件、路径与编码
-12. 标准库精选
-13. 测试：pytest 入门
-14. 打包与项目结构
+11. [文件、路径与编码]({{ '/posts/python-files-paths/' | relative_url }})
+12. [标准库精选]({{ '/posts/python-stdlib/' | relative_url }})
+13. [测试：pytest 入门]({{ '/posts/python-pytest/' | relative_url }})
+14. [打包与项目结构]({{ '/posts/python-packaging/' | relative_url }})
 
 已有工具链：[uv 入门与实战]({{ '/posts/uv-tutorial/' | relative_url }})
 
