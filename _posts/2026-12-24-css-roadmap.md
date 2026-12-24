@@ -57,17 +57,17 @@ CSS 看起来简单——写几条声明，页面就变样了。但真正遇到"
 
 ### 卷三 · 视觉与动效
 
-11. 背景、渐变与遮罩
-12. 圆角、阴影与边框
-13. 过渡与关键帧动画
-14. transform 与合成层
+11. [背景、渐变与遮罩]({{ '/posts/css-backgrounds/' | relative_url }})
+12. [圆角、阴影与边框]({{ '/posts/css-shadows/' | relative_url }})
+13. [过渡与关键帧动画]({{ '/posts/css-transitions/' | relative_url }})
+14. [transform 与合成层]({{ '/posts/css-transform/' | relative_url }})
 
 ### 卷四 · 现代 CSS 与工程
 
-15. 现代选择器与容器查询
-16. CSS 架构与命名
-17. 预处理器与 Tailwind
-18. CSS 性能与调试实践
+15. [现代选择器与容器查询]({{ '/posts/css-modern/' | relative_url }})
+16. [CSS 架构与命名]({{ '/posts/css-architecture/' | relative_url }})
+17. [预处理器与 Tailwind]({{ '/posts/css-preprocessors/' | relative_url }})
+18. [CSS 性能与调试实践]({{ '/posts/css-performance/' | relative_url }})
 
 ## 怎么学这套教程
 
