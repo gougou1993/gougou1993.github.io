@@ -1,6 +1,6 @@
 ---
 icon: fas fa-wand-magic-sparkles
-order: 9
+order: 10
 ---
 
 ## Vibe Coding 教程系列
