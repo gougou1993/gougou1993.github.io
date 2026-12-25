@@ -1,6 +1,6 @@
 ---
 icon: fab fa-python
-order: 9
+order: 10
 ---
 
 ## Python 教程系列

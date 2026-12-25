@@ -1,6 +1,6 @@
 ---
 icon: fab fa-weixin
-order: 8
+order: 9
 ---
 
 ## 微信小程序开发教程系列
