@@ -9,6 +9,8 @@ tags: [RAG, LLM, 检索, AI]
 
 RAG（Retrieval-Augmented Generation，检索增强生成）是目前把大模型接到私有知识上最主流的方案。不用重新训练模型，也不用把所有文档塞进提示词，就能让 AI 基于你的资料回答问题。
 
+> 本篇是 [Agent RAG 教程系列]({{ '/agent-rag/' | relative_url }}) 的概念基础篇；切分、混合检索、Agent 自主检索与评测见[系列总览]({{ '/posts/agent-rag-roadmap/' | relative_url }})。
+
 ## 为什么需要 RAG
 
 大模型有三个先天限制：
