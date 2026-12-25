@@ -1,6 +1,6 @@
 ---
 icon: fas fa-desktop
-order: 15
+order: 16
 ---
 
 ## DeepSeek Harness 工作台教程系列

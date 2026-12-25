@@ -1,6 +1,6 @@
 ---
 icon: fas fa-clipboard-list
-order: 18
+order: 19
 ---
 
 ## AI 项目经理岗位教程系列

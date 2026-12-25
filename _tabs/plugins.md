@@ -1,6 +1,6 @@
 ---
 icon: fas fa-puzzle-piece
-order: 14
+order: 15
 ---
 
 ## DeepSeek Harness 插件系列
