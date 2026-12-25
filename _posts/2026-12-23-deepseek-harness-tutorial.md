@@ -9,6 +9,8 @@ tags: [DeepSeek Harness, DSH, Agent, AI]
 
 这个博客本身就是用 DSH 维护的：写文章、跑 Jekyll 构建、提交推送、排查问题，都在它里面完成。下面按"是什么 → 怎么上手 → 内部怎么跑 → 怎么扩展"的顺序讲，内容以当前安装版（写作时为 `0.3.0-rc.2`）的官方文档为准，具体以你本机版本为准。
 
+> 本篇是 [DeepSeek Harness 核心教程系列]({{ '/dsh-core/' | relative_url }}) 的概念基础篇；内核架构、轮次生命周期、工具流水线与能力 Seams 见[系列总览]({{ '/posts/dsh-core-roadmap/' | relative_url }})。
+
 ## DSH 是什么
 
 DeepSeek Harness 是一个可配置、可扩展的 Agent Harness。它把大模型包成能干活的开发助手：读写文件、执行命令、调用工具、委派子代理、维护计划，并在需要时向你请求审批。

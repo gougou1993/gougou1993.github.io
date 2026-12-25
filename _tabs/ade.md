@@ -1,6 +1,6 @@
 ---
 icon: fas fa-server
-order: 18
+order: 19
 ---
 
 ## ADE 智能体开发环境教程系列
